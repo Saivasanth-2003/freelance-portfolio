@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d470e40a.css",
+    "main.js": "/static/js/main.1af6e7cf.js",
+    "static/media/artificial-intelligence.png": "/static/media/artificial-intelligence.960760dd4d86c19cb3d2.png",
+    "static/media/service.png": "/static/media/service.cff995109e538d8b4211.png",
+    "static/media/outdated.png": "/static/media/outdated.d4eaef7e7d4ed6120840.png",
+    "static/media/risk.png": "/static/media/risk.6a6c780f899b0670169c.png",
+    "static/media/mark.png": "/static/media/mark.0b4ccf18de4d506fee96.png",
+    "static/media/standards.png": "/static/media/standards.ee09023da83c76ad315e.png",
+    "static/media/system.png": "/static/media/system.d14a9409fb6faa46abaf.png",
+    "static/media/palette.png": "/static/media/palette.2b8e012f3e6ee2ae3550.png",
+    "static/media/rocket.png": "/static/media/rocket.449f9cbcdc53b6784970.png",
+    "index.html": "/index.html",
+    "main.d470e40a.css.map": "/static/css/main.d470e40a.css.map",
+    "main.1af6e7cf.js.map": "/static/js/main.1af6e7cf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d470e40a.css",
+    "static/js/main.1af6e7cf.js"
+  ]
+}

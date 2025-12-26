@@ -1,0 +1,151 @@
+.footer {
+    background-color: #0f0f11;
+    color: #e0e0e0;
+    padding: 60px 20px 20px;
+    position: relative;
+  
+    .footer-container {
+      max-width: 1280px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+  
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 100px;
+    }
+  
+    .footer-brand {
+      .brand-name {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #00bfff;
+      }
+  
+      .brand-description {
+        margin: 15px 0;
+        line-height: 1.6;
+        font-family: "Jost", sans-serif;
+        color: #b0b0b0;
+      }
+  
+      .social-icons {
+        display: flex;
+        gap: 16px;
+        margin-top: 15px;
+  
+        .social-link {
+          color: #e0e0e0;
+          font-size: 1.4rem;
+          font-family: "Jost", sans-serif;
+          transition: color 0.3s;
+  
+          &:hover {
+            color: #00bfff;
+          }
+        }
+      }
+    }
+  
+    .footer-section {
+      h4 {
+        font-size: 1.1rem;
+        margin-bottom: 12px;
+        color: #ffffff;
+      }
+  
+      ul {
+        list-style: none;
+        padding: 0;
+  
+        li {
+          margin-bottom: 8px;
+  
+          a {
+            color: #b0b0b0;
+            text-decoration: none;
+            font-family: "Jost", sans-serif;
+            transition: color 0.3s;
+  
+            &:hover {
+              color: #00bfff;
+            }
+          }
+        }
+      }
+    }
+  
+    .contact-section {
+      .contact-info {
+        .contact-item {
+          display: flex;
+          font-family: "Jost", sans-serif;
+          align-items: center;
+          gap: 10px;
+          margin-bottom: 10px;
+          font-size: 0.95rem;
+  
+          svg {
+            color: #00bfff;
+          }
+        }
+      }
+    }
+  
+    .footer-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-family: "Jost", sans-serif;
+      border-top: 1px solid #2c2c2c;
+      padding-top: 20px;
+      font-size: 0.9rem;
+      color: #aaa;
+  
+      @media (min-width: 768px) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+  
+      .footer-links {
+        display: flex;
+        gap: 20px;
+  
+        a {
+          color: #aaa;
+          font-family: "Jost", sans-serif;
+          text-decoration: none;
+  
+          &:hover {
+            color: #00bfff;
+          }
+        }
+      }
+    }
+  
+    .scroll-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #00bfff;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 44px;
+      font-family: "Jost", sans-serif;
+      height: 44px;
+      font-size: 1.4rem;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(0, 191, 255, 0.4);
+      transition: all 0.3s ease;
+  
+      &:hover {
+        background: #009acd;
+      }
+    }
+  }
+  
